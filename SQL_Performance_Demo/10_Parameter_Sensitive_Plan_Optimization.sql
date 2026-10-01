@@ -122,7 +122,11 @@ WHERE name = 'PARAMETER_SENSITIVE_PLAN_OPTIMIZATION';
 GO
 
 -- Enable PSP for database (SQL Server 2022+)
--- ALTER DATABASE SCOPED CONFIGURATION SET PARAMETER_SENSITIVE_PLAN_OPTIMIZATION = ON;
+-- 
+ALTER DATABASE SCOPED CONFIGURATION SET PARAMETER_SENSITIVE_PLAN_OPTIMIZATION = ON;
+GO
+
+DBCC FREEPROCCACHE;
 GO
 
 -- SQL Server 2022 will detect the parameter sensitivity and create
@@ -133,3 +137,24 @@ EXEC dbo.UserDestination 'Jaipur';   -- 1000 Row(s)
 EXEC dbo.UserDestination 'Udaipur'; -- 100000 Row(s)
 EXEC dbo.UserDestination 'Agra'; -- 898999 Row(s)
 GO
+
+DBCC FREEPROCCACHE;
+GO
+
+-- SQL Server 2022 will detect the parameter sensitivity and create
+-- multiple plans automatically (if enabled and supported)
+
+EXEC dbo.UserDestination 'Agra'; -- 898999 Row(s)
+EXEC dbo.UserDestination 'Udaipur'; -- 100000 Row(s)
+EXEC dbo.UserDestination 'Jaipur';   -- 1000 Row(s)
+EXEC dbo.UserDestination 'New Delhi';  -- 1 Row(s)
+GO
+
+-- ============================================================================
+-- CLEANUP (Optional)
+-- ============================================================================
+/*
+DROP PROCEDURE IF EXISTS dbo.UserDestination;
+DROP TABLE IF EXISTS dbo.UsersForSniffing;
+GO
+*/

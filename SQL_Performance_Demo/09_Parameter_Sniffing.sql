@@ -99,8 +99,14 @@ CREATE NONCLUSTERED INDEX IX_Orders_Region
 GO
 
 -- Update statistics
-UPDATE STATISTICS dbo.OrdersForSniffing WITH FULLSCAN;
+UPDATE STATISTICS dbo.OrdersForSniffing 
+WITH FULLSCAN, NORECOMPUTE;
 GO
+
+UPDATE dbo.OrdersForSniffing
+SET Status = 'Cancelled'
+WHERE Status = 'pippo'
+
 
 -- Verify data distribution
 SELECT Status, COUNT(*) AS OrderCount
@@ -351,8 +357,8 @@ GO
 SET STATISTICS IO ON;
 
 -- Always uses plan optimized for 'Completed' regardless of actual parameter
-EXEC dbo.GetOrdersByStatus_OptimizeFor @Status = 'Completed';  -- Good
 EXEC dbo.GetOrdersByStatus_OptimizeFor @Status = 'Cancelled';  -- Acceptable trade-off
+EXEC dbo.GetOrdersByStatus_OptimizeFor @Status = 'Completed';  -- Good
 EXEC dbo.GetOrdersByStatus_OptimizeFor @Status = 'Pending';    -- Acceptable
 
 SET STATISTICS IO OFF;
@@ -384,8 +390,8 @@ GO
 SET STATISTICS IO ON;
 
 -- Creates "generic" plan based on statistics
-EXEC dbo.GetOrdersByStatus_OptimizeForUnknown @Status = 'Completed';
 EXEC dbo.GetOrdersByStatus_OptimizeForUnknown @Status = 'Cancelled';
+EXEC dbo.GetOrdersByStatus_OptimizeForUnknown @Status = 'Completed';
 EXEC dbo.GetOrdersByStatus_OptimizeForUnknown @Status = 'Pending';
 -- Same plan for all, compromise performance
 
@@ -574,6 +580,7 @@ END
 GO
 
 EXEC dbo.GetOrdersByStatus_Branching @Status = 'Cancelled';   -- Uses SmallSet procedure
+EXEC dbo.GetOrdersByStatus_Branching @Status = 'Pending';   -- Uses LargeSet procedure
 EXEC dbo.GetOrdersByStatus_Branching @Status = 'Completed';   -- Uses LargeSet procedure
 GO
 

@@ -103,7 +103,7 @@ GO
 SET STATISTICS IO ON;
 SET STATISTICS TIME ON;
 
-SELECT * FROM dbo.GetProductSales_Inline(100);
+SELECT * FROM dbo.GetProductSales_Inline(6);
 -- Check execution plan: Optimizer can see through the function
 -- Uses index efficiently
 GO
@@ -578,17 +578,17 @@ GO
 -- CLEANUP (Optional)
 -- ============================================================================
 /*
-DROP FUNCTION dbo.GetProductSales_Inline;
-DROP FUNCTION dbo.GetProductSales_MultiStatement;
-DROP FUNCTION dbo.GetCategorySalesSummary_Inline;
-DROP FUNCTION dbo.GetProductSalesWithCalculations;
-DROP FUNCTION dbo.GetProductSalesWithCalculations_Inline;
-DROP FUNCTION dbo.GetProductTotalSales_Scalar;
-DROP FUNCTION dbo.GetProductTotalSales_Inline;
-DROP FUNCTION dbo.GetRecentSales_Old;
-DROP FUNCTION dbo.GetRecentSales_New;
-DROP PROCEDURE dbo.GetProductSalesWithCalculations_SP;
-DROP TABLE dbo.SalesForTVF;
-DROP TABLE dbo.ProductsForTVF;
+DROP FUNCTION IF EXISTS dbo.GetProductSales_Inline;
+DROP FUNCTION IF EXISTS dbo.GetProductSales_MultiStatement;
+DROP FUNCTION IF EXISTS dbo.GetCategorySalesSummary_Inline;
+DROP FUNCTION IF EXISTS dbo.GetProductSalesWithCalculations;
+DROP FUNCTION IF EXISTS dbo.GetProductSalesWithCalculations_Inline;
+DROP FUNCTION IF EXISTS dbo.GetProductTotalSales_Scalar;
+DROP FUNCTION IF EXISTS dbo.GetProductTotalSales_Inline;
+DROP FUNCTION IF EXISTS dbo.GetRecentSales_Old;
+DROP FUNCTION IF EXISTS dbo.GetRecentSales_New;
+DROP PROCEDURE IF EXISTS dbo.GetProductSalesWithCalculations_SP;
+DROP TABLE IF EXISTS dbo.SalesForTVF;
+DROP TABLE IF EXISTS dbo.ProductsForTVF;
 GO
 */

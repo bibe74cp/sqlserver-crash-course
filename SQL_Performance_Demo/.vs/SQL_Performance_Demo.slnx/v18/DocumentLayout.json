@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Work.Git\\CodicePlastico\\internal\\sqlserver-crash-course\\SQL_Performance_Demo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Work.Git\\CodicePlastico\\internal\\sqlserver-crash-course\\SQL_Performance_Demo\\11_Optional_Parameter_Plan_Optimization.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:11_Optional_Parameter_Plan_Optimization.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Work.Git\\CodicePlastico\\internal\\sqlserver-crash-course\\SQL_Performance_Demo\\10_Parameter_Sensitive_Plan_Optimization.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:10_Parameter_Sensitive_Plan_Optimization.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Work.Git\\CodicePlastico\\internal\\sqlserver-crash-course\\SQL_Performance_Demo\\09_Parameter_Sniffing.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:09_Parameter_Sniffing.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "09_Parameter_Sniffing.sql - RAMANUJAN.PerformanceDemo (METRA\\a.turelli (60))",
+              "DocumentMoniker": "C:\\Work.Git\\CodicePlastico\\internal\\sqlserver-crash-course\\SQL_Performance_Demo\\09_Parameter_Sniffing.sql",
+              "RelativeDocumentMoniker": "09_Parameter_Sniffing.sql",
+              "ToolTip": "C:\\Work.Git\\CodicePlastico\\internal\\sqlserver-crash-course\\SQL_Performance_Demo\\09_Parameter_Sniffing.sql - RAMANUJAN.PerformanceDemo (METRA\\a.turelli (60))",
+              "RelativeToolTip": "09_Parameter_Sniffing.sql - RAMANUJAN.PerformanceDemo (METRA\\a.turelli (60))",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-09-15T09:04:08.5Z",
+              "IsPinned": true,
+              "EditorCaption": " - RAMANUJAN.PerformanceDemo (METRA\\a.turelli (60))"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "10_Parameter_Sensitive_Plan_Optimization.sql - not connected",
+              "DocumentMoniker": "C:\\Work.Git\\CodicePlastico\\internal\\sqlserver-crash-course\\SQL_Performance_Demo\\10_Parameter_Sensitive_Plan_Optimization.sql",
+              "RelativeDocumentMoniker": "10_Parameter_Sensitive_Plan_Optimization.sql",
+              "ToolTip": "C:\\Work.Git\\CodicePlastico\\internal\\sqlserver-crash-course\\SQL_Performance_Demo\\10_Parameter_Sensitive_Plan_Optimization.sql - not connected",
+              "RelativeToolTip": "10_Parameter_Sensitive_Plan_Optimization.sql - not connected",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-09-15T09:13:22.055Z",
+              "IsPinned": true,
+              "EditorCaption": " - not connected"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "11_Optional_Parameter_Plan_Optimization.sql - not connected",
+              "DocumentMoniker": "C:\\Work.Git\\CodicePlastico\\internal\\sqlserver-crash-course\\SQL_Performance_Demo\\11_Optional_Parameter_Plan_Optimization.sql",
+              "RelativeDocumentMoniker": "11_Optional_Parameter_Plan_Optimization.sql",
+              "ToolTip": "C:\\Work.Git\\CodicePlastico\\internal\\sqlserver-crash-course\\SQL_Performance_Demo\\11_Optional_Parameter_Plan_Optimization.sql - not connected",
+              "RelativeToolTip": "11_Optional_Parameter_Plan_Optimization.sql - not connected",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-09-15T09:16:51.577Z",
+              "IsPinned": true,
+              "EditorCaption": " - not connected"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{956e1b22-878b-499b-ac5c-2705c05370ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{956e1b22-878b-499b-ac5c-2705c05370ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{956e1b22-878b-499b-ac5c-2705c05370ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{956e1b22-878b-499b-ac5c-2705c05370ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{956e1b22-878b-499b-ac5c-2705c05370ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{956e1b22-878b-499b-ac5c-2705c05370ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{f3a1c5d6-8e9b-4c2a-b5f7-3d6e8a9c1b4f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{f3a1c5d6-8e9b-4c2a-b5f7-3d6e8a9c1b4f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
